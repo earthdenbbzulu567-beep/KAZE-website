@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070a0c">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>Product Tour — KAZE Traders</title>
+  <style>
+    .shot-card { 
+      border-radius: 12px; 
+      border: 1px solid var(--border); 
+      overflow: hidden; 
+      background: var(--bg-card); 
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+    .shot-card:hover { transform: translateY(-4px); }
+    .shot-card img { width: 100%; display: block; border-bottom: 1px solid var(--border); }
+    .shot-content { padding: 1.25rem; }
+    .shot-content h3 { margin-bottom: 0.5rem; color: var(--green-bright); }
+    .shot-content p { margin: 0; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <nav class="nav" role="navigation" aria-label="Main">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand"><img src="assets/logo-icon.png" width="36" height="36" alt=""><span>KAZE Traders</span></a>
+      <div class="nav-links">
+        <a href="features.html">Features</a><a href="compare.html">Compare</a><a href="pricing.html">Pricing</a>
+        <a href="services.html">Services</a><a href="apps.html">Apps</a><a href="screenshots.html" class="active">Product</a>
+        <a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-cta"><a href="https://kaze-traders-business-app-cn0y.onrender.com" class="btn btn-primary">Launch app</a></div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="container">
+        <span class="kicker">Product Tour</span>
+        <h1>See the desk in action</h1>
+        <p>Real screenshots from the live KAZE Business Manager. Notice the seamless switch between Dark and Light modes.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container grid grid-2">
+        
+        <div class="shot-card reveal">
+          <img src="assets/screenshots/dashboard.png" alt="KAZE Dashboard" onerror="this.src='https://via.placeholder.com/800x500/121a1f/2ecc71?text=Save+dashboard.png'">
+          <div class="shot-content">
+            <h3>1. Workshop Bench (Dark Mode)</h3>
+            <p>The central command center. See live P&L, mode alerts for low stock, and your monthly revenue goals.</p>
+          </div>
+        </div>
+
+        <div class="shot-card reveal">
+          <img src="assets/screenshots/supreme.png" alt="KAZE Supreme Desk" onerror="this.src='https://via.placeholder.com/800x500/121a1f/2ecc71?text=Save+rfm.png'">
+          <div class="shot-content">
+            <h3>2. Supreme Desk: RFM Analysis</h3>
+            <p>Advanced customer segmentation. Our algorithms score customers into Champions, Loyal, and At Risk so you know exactly who to market to.</p>
+          </div>
+        </div>
+
+        <div class="shot-card reveal">
+          <img src="assets/screenshots/till.png" alt="KAZE Till" onerror="this.src='https://via.placeholder.com/800x500/121a1f/2ecc71?text=Save+till.png'">
+          <div class="shot-content">
+            <h3>3. The Counter / Till</h3>
+            <p>Built for speed. One-click quick-sell buttons for your top items, instantly updating your daily sales revenue chart.</p>
+          </div>
+        </div>
+
+        <div class="shot-card reveal">
+          <img src="assets/screenshots/analytics.png" alt="Inventory Analytics" onerror="this.src='https://via.placeholder.com/800x500/121a1f/2ecc71?text=Save+inventory.png'">
+          <div class="shot-content">
+            <h3>4. Inventory Analytics</h3>
+            <p>ABC Analysis calculates which products bring in 80% of your revenue (Class A) so you never run out of your best sellers.</p>
+          </div>
+        </div>
+
+        <div class="shot-card reveal">
+          <img src="assets/screenshots/reports.png" alt="KAZE Reports" onerror="this.src='https://via.placeholder.com/800x500/121a1f/2ecc71?text=Save+reports.png'">
+          <div class="shot-content">
+            <h3>5. Financial Reports</h3>
+            <p>Visualize your cash flow, top products by revenue, and expense categories with interactive charts.</p>
+          </div>
+        </div>
+
+        <div class="shot-card reveal">
+          <img src="assets/screenshots/billing.png" alt="KAZE Billing" onerror="this.src='https://via.placeholder.com/800x500/121a1f/2ecc71?text=Save+billing.png'">
+          <div class="shot-content">
+            <h3>6. Transparent Packages</h3>
+            <p>Upgrade seamlessly. Our straightforward USD annual billing via Stripe means no hidden traps (Light Mode).</p>
+          </div>
+        </div>
+
+        <div class="shot-card reveal" style="grid-column: 1 / -1; max-width: 800px; margin: 0 auto; width: 100%;">
+          <img src="assets/screenshots/settings.png" alt="KAZE Settings" onerror="this.src='https://via.placeholder.com/800x500/121a1f/2ecc71?text=Save+settings.png'">
+          <div class="shot-content">
+            <h3>7. UI Modes & Business Details</h3>
+            <p>Configure the app to behave like a Mobile drawer, Tablet rail, or PC desktop. Set your currency, business name, and invoice prefixes.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container"><div class="footer-bottom"><span>© <span data-year>2026</span> Ephraim Zulu · KAZE Traders.</span></div></div>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

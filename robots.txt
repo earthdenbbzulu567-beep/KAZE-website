@@ -1,0 +1,11 @@
+# KAZE Traders marketing site — crawler rules
+User-agent: *
+Allow: /
+
+Disallow: /404.html
+
+# Sitemaps & discovery
+Sitemap: https://kazetraders.com/sitemap.xml
+
+# Optional host-meta style hints for humans / app
+# humans.txt and site.webmanifest are public and index-friendly as files

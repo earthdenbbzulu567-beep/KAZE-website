@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070a0c">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>FAQ — KAZE Traders</title>
+</head>
+<body>
+  <nav class="nav" role="navigation" aria-label="Main">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand"><img src="assets/logo-icon.png" width="36" height="36" alt=""><span>KAZE Traders</span></a>
+      <div class="nav-links">
+        <a href="features.html">Features</a><a href="compare.html">Compare</a><a href="pricing.html">Pricing</a>
+        <a href="services.html">Services</a><a href="apps.html">Apps</a><a href="screenshots.html">Product</a>
+        <a href="about.html">About</a><a href="faq.html" class="active">FAQ</a><a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-cta"><a href="https://kaze-traders-business-app-cn0y.onrender.com" class="btn btn-primary">Launch app</a></div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="container">
+        <span class="kicker">FAQ</span>
+        <h1>Detailed Answers</h1>
+        <p>Everything you need to know about security, billing, and how the app works.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container faq-list">
+        <div class="faq-item reveal"><button type="button" aria-expanded="false">Is KAZE really free to start? <span class="chev">+</span></button><div class="faq-body">Yes. The New User tier is $0/year forever. It includes the core till, stock (up to 20 items), customers, and tasks. You only upgrade if you need the advanced books or Supreme Desk.</div></div>
+        
+        <div class="faq-item reveal"><button type="button" aria-expanded="false">How does billing work? <span class="chev">+</span></button><div class="faq-body">KAZE uses an annual subscription billed in USD via Stripe. You are not forced into a monthly plan. You can cancel auto-renewal at any time through the Stripe billing portal inside Settings → Plans.</div></div>
+        
+        <div class="faq-item reveal"><button type="button" aria-expanded="false">What happens if my payment fails? <span class="chev">+</span></button><div class="faq-body">If a renewal fails, your account enters a 3-day grace period where you keep full access. If not updated after 3 days, your desk safely drops to the Free tier until payment succeeds.</div></div>
+        
+        <div class="faq-item reveal"><button type="button" aria-expanded="false">Who owns my shop data? <span class="chev">+</span></button><div class="faq-body">You do. Ephraim Zulu / KAZE Traders owns the software code, but you own 100% of the data you type. We do not sell your data. We use Stripe (payments) and OAuth (login) as data processors.</div></div>
+        
+        <div class="faq-item reveal"><button type="button" aria-expanded="false">Can I export my records? <span class="chev">+</span></button><div class="faq-body">Yes. You are never locked in. You can export CSVs of your stock, sales, and customers, or download a full PDF backup from Settings.</div></div>
+        
+        <div class="faq-item reveal"><button type="button" aria-expanded="false">How secure is the app? <span class="chev">+</span></button><div class="faq-body">Very. Passwords are cryptographically hashed. Sessions use HttpOnly cookies to prevent hijacking. You can enable 2FA (Google Authenticator) and use OAuth (Google/Microsoft) to log in securely.</div></div>
+
+        <div class="faq-item reveal"><button type="button" aria-expanded="false">What is the "Supreme Desk"? <span class="chev">+</span></button><div class="faq-body">It is our advanced analytics suite (included in CEO and Founder tiers). It uses algorithms like RFM (Recency, Frequency, Monetary) to segment your customers, and generates 30/60/90-day cash flow forecasts based on your historical revenue.</div></div>
+
+        <div class="faq-item reveal"><button type="button" aria-expanded="false">Can my staff use the same account? <span class="chev">+</span></button><div class="faq-body">You can invite staff members. They get their own logins and will only see the modules you allow (e.g., Till only). They cannot see profit margins or change company settings.</div></div>
+
+        <div class="faq-item reveal"><button type="button" aria-expanded="false">What are the breach penalties? <span class="chev">+</span></button><div class="faq-body">KAZE has strict legal protections (Licence v6.0.0). Forcing a paid tier without payment, or initiating a chargeback after using the software, results in a debt equal to one year of that tier's price plus fees. Reselling the software incurs a minimum $100 penalty.</div></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container"><div class="footer-bottom"><span>© <span data-year>2026</span> Ephraim Zulu · KAZE Traders.</span></div></div></footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

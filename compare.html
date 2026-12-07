@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070a0c">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>Compare — KAZE Traders</title>
+</head>
+<body>
+  <nav class="nav" role="navigation" aria-label="Main">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand"><img src="assets/logo-icon.png" width="36" height="36" alt=""><span>KAZE Traders</span></a>
+      <div class="nav-links">
+        <a href="features.html">Features</a><a href="compare.html" class="active">Compare</a><a href="pricing.html">Pricing</a>
+        <a href="services.html">Services</a><a href="apps.html">Apps</a><a href="screenshots.html">Product</a>
+        <a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-cta"><a href="https://kaze-traders-business-app-cn0y.onrender.com" class="btn btn-primary">Launch app</a></div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="container">
+        <span class="kicker">Comparison</span>
+        <h1>Under the Hood vs. The Alternatives</h1>
+        <p>Why KAZE's architecture beats spreadsheets, legacy POS systems, and enterprise ERPs.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="table-wrap reveal">
+          <table class="compare">
+            <thead>
+              <tr>
+                <th>Capability & Logic</th>
+                <th style="color:var(--green-bright)">KAZE Traders</th>
+                <th>Spreadsheets</th>
+                <th>Legacy POS</th>
+                <th>Enterprise ERP</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Data Architecture</strong></td>
+                <td style="color:var(--green-bright)">Relational SQL (PostgreSQL)</td>
+                <td>Flat files (error-prone)</td>
+                <td>Local closed database</td>
+                <td>Complex SQL (requires admin)</td>
+              </tr>
+              <tr>
+                <td><strong>Till & Books Sync</strong></td>
+                <td style="color:var(--green-bright)">Algorithmic auto-posting</td>
+                <td>Manual copy-paste</td>
+                <td>Separate Z-Reports</td>
+                <td>Requires integration modules</td>
+              </tr>
+              <tr>
+                <td><strong>Customer Segmentation</strong></td>
+                <td style="color:var(--green-bright)">Native RFM Algorithm</td>
+                <td>None (guesswork)</td>
+                <td>None</td>
+                <td>Costly add-on module</td>
+              </tr>
+              <tr>
+                <td><strong>Cash Flow Predictions</strong></td>
+                <td style="color:var(--green-bright)">Trailing revenue forecast</td>
+                <td>Manual extrapolation</td>
+                <td>Basic projections</td>
+                <td>Requires data scientists</td>
+              </tr>
+              <tr>
+                <td><strong>Inventory Valuation</strong></td>
+                <td style="color:var(--green-bright)">Live Weighted Average</td>
+                <td>Formulas break easily</td>
+                <td>End-of-day only</td>
+                <td>Complex FIFO/LIFO config</td>
+              </tr>
+              <tr>
+                <td><strong>Document Versioning</strong></td>
+                <td style="color:var(--green-bright)">SQL Trigger snapshots</td>
+                <td>Save-As (v1, v2, final)</td>
+                <td>None</td>
+                <td>Version control (if enabled)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container"><div class="footer-bottom"><span>© <span data-year>2026</span> Ephraim Zulu · KAZE Traders.</span></div></div></footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
