@@ -1011,3 +1011,164 @@ table.compare tr:last-child td { border-bottom: none; }
   pointer-events: none;
   transition: width 0.05s linear;
 }
+
+
+/* ==========================================================================
+   Emblem brand system + modern uniqueness pass
+   ========================================================================== */
+
+.nav-brand {
+  gap: 0.75rem;
+}
+.nav-brand img {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 12px rgba(46, 204, 113, 0.35));
+  transition: transform 0.3s var(--ease), filter 0.3s var(--ease);
+}
+.nav-brand:hover img {
+  transform: scale(1.06) rotate(-2deg);
+  filter: drop-shadow(0 0 18px rgba(46, 204, 113, 0.55));
+}
+.nav-brand span {
+  background: linear-gradient(120deg, #fff 0%, #c8f0d8 50%, #2ecc71 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+/* Hero emblem stage */
+.hero-emblem {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 320px;
+}
+.hero-emblem::before {
+  content: "";
+  position: absolute;
+  width: min(100%, 380px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 50% 45%, rgba(46, 204, 113, 0.22), transparent 55%),
+    radial-gradient(circle at 70% 70%, rgba(59, 158, 255, 0.08), transparent 50%);
+  animation: kz-orbit-glow 8s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+.hero-emblem::after {
+  content: "";
+  position: absolute;
+  width: min(92%, 340px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid rgba(46, 204, 113, 0.18);
+  box-shadow:
+    0 0 0 1px rgba(255,255,255,0.04) inset,
+    0 0 60px rgba(46, 204, 113, 0.12);
+  animation: kz-spin-slow 28s linear infinite;
+  pointer-events: none;
+}
+.hero-emblem img {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 300px);
+  height: auto;
+  filter: drop-shadow(0 12px 40px rgba(0,0,0,0.5));
+  animation: kz-float 5.5s var(--ease) infinite;
+}
+
+@keyframes kz-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+@keyframes kz-orbit-glow {
+  from { transform: scale(0.96); opacity: 0.85; }
+  to { transform: scale(1.06); opacity: 1; }
+}
+@keyframes kz-spin-slow {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-emblem img,
+  .hero-emblem::before,
+  .hero-emblem::after { animation: none !important; }
+}
+
+/* Brand mark chip */
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.35rem 0.75rem 0.35rem 0.35rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,0.03);
+}
+.brand-mark img {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+}
+
+/* Footer logo */
+.footer-brand .nav-brand img {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+}
+.footer-emblem {
+  margin-top: 1.25rem;
+  width: 120px;
+  height: auto;
+  opacity: 0.9;
+  filter: drop-shadow(0 0 20px rgba(46, 204, 113, 0.2));
+}
+
+/* Mesh background upgrade */
+body::before {
+  background:
+    radial-gradient(1000px 560px at 8% -12%, rgba(46, 204, 113, 0.11), transparent 55%),
+    radial-gradient(800px 480px at 100% 0%, rgba(59, 158, 255, 0.07), transparent 50%),
+    radial-gradient(700px 420px at 50% 110%, rgba(46, 204, 113, 0.06), transparent 45%),
+    radial-gradient(400px 400px at 80% 60%, rgba(155, 89, 182, 0.04), transparent 60%);
+}
+
+/* Glass nav stronger */
+.nav {
+  background: rgba(7, 10, 12, 0.72);
+  border-bottom-color: rgba(46, 204, 113, 0.08);
+}
+
+/* Card edge glow on hover more premium */
+.card:hover,
+.price-card:hover {
+  box-shadow:
+    0 0 0 1px rgba(46, 204, 113, 0.2),
+    0 16px 48px rgba(0, 0, 0, 0.35),
+    0 0 40px rgba(46, 204, 113, 0.08);
+}
+
+/* Unique section divider */
+.section-divider {
+  height: 1px;
+  border: none;
+  margin: 0;
+  background: linear-gradient(90deg, transparent, rgba(46, 204, 113, 0.35), transparent);
+}
+
+/* Hero kicker with emblem dot */
+.kicker::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--green-bright);
+  box-shadow: 0 0 10px var(--green-glow);
+  display: inline-block;
+}
